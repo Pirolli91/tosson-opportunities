@@ -1,0 +1,301 @@
+{
+  "asOf": "2026-12-04",
+  "organization": {
+    "name": "Tosson Environmental Analytics",
+    "legalName": "Tosson Services LLC",
+    "location": "Mebane, North Carolina",
+    "principal": "Temitope D. Soneye, PhD",
+    "uei": "KC31W9F8P7D6",
+    "cage": "1A1V5",
+    "naics": "541620 · Environmental Consulting Services",
+    "qualifications": "PhD in Nanoengineering, North Carolina A&T State University. Research in PFAS remediation and the fate of contaminants during sludge treatment.",
+    "registration": "The firm reports active SAM registration and North Carolina eVP enrollment. Check the issuing registry before an award.",
+    "capabilitiesUrl": "https://tossonanalytics.com/capability-statement.pdf",
+    "firmUrl": "https://tossonanalytics.com/about",
+    "consultUrl": "https://tossonanalytics.com/services",
+    "dashboardUrl": "https://tossonanalytics.com/dashboard"
+  },
+  "services": [
+    {
+      "name": "PFAS occurrence and treatment review",
+      "audience": "Water systems, utilities and research teams",
+      "scope": "Review sampling records, reporting limits, units and site history. Identify data gaps and interpret treatment evidence in the context of the system’s source water.",
+      "output": "A sample-level evidence table, a gap register and a technical memo that distinguishes occurrence from a compliance finding.",
+      "ask": "Provide the water-system ID, reporting period and the decision the team needs to make."
+    },
+    {
+      "name": "Environmental data and mapping",
+      "audience": "Public agencies, community groups and research partners",
+      "scope": "Reconcile identifiers across water datasets, document county assignments, and design an analysis a second reviewer can reproduce.",
+      "output": "A documented dataset, source and unit definitions, and a map or dashboard with traceable figures.",
+      "ask": "Describe the geography, the source systems and who will use the output."
+    },
+    {
+      "name": "Federal and state contracting",
+      "audience": "Acquisition teams and prime contractors",
+      "scope": "Support environmental data analysis, literature synthesis and research work packages. Define acceptance criteria and the evidence to be delivered with each milestone.",
+      "output": "A scoped statement of work, a deliverables schedule and a capability statement suitable for vendor review.",
+      "ask": "Include the notice number, submission deadline, place of performance and requested role."
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "fas-wildfire-27",
+      "title": "Wildfire Policy Entrepreneurship Fellowship",
+      "funder": "Federation of American Scientists",
+      "sector": "Nonprofit / foundation",
+      "instrument": "Fellowship",
+      "route": "Individual",
+      "status": "Open",
+      "verifiedOn": "2026-12-04",
+      "deadline": "2026-12-11",
+      "deadlineAt": "2026-12-11T23:59:00-05:00",
+      "deadlineNote": "11:59 p.m. Eastern",
+      "amount": "$5,000 stipend",
+      "fit": "Develop a state-level policy for post-fire monitoring of source waters, with an agency identified that can implement it.",
+      "eligibility": "Individuals from consulting, research and other backgrounds may apply. The sponsor seeks an implementable state-level wildfire policy idea.",
+      "nextStep": "Describe the state decision, who can act, and how evidence would change the decision. Budget about five hours per week, January 25–June 21, for mandatory programming and deliverables.",
+      "source": "https://fas.org/career/wildfire-pef/",
+      "evidence": []
+    },
+    {
+      "id": "sej-rivers-26",
+      "title": "Follow the Water reporting grants",
+      "funder": "Society of Environmental Journalists",
+      "sector": "Nonprofit / foundation",
+      "instrument": "Reporting grant",
+      "route": "Individual",
+      "status": "Open",
+      "verifiedOn": "2026-12-04",
+      "deadline": "2026-12-18",
+      "deadlineAt": null,
+      "deadlineNote": "Calendar date published. Confirm the closing hour in the member portal.",
+      "amount": "$5,000 per story grant",
+      "fit": "An independently edited investigation tracing a drinking-water decision upstream through the Haw or Cape Fear watershed.",
+      "eligibility": "The individual lead or newsroom’s named applicant must be a current SEJ member. At least one editorial letter is required. Prospective members are asked to allow a week to join.",
+      "nextStep": "Confirm membership eligibility and editorial independence. Secure an editor’s letter and prepare a reporting budget.",
+      "source": "https://www.fejrivers.org/",
+      "evidence": [
+        {
+          "label": "Public guidelines",
+          "url": "https://www.fejrivers.org/guidelines"
+        },
+        {
+          "label": "Member guidelines and application",
+          "url": "https://sej.memberclicks.net/2026-fej-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "serdp-residuals-28",
+      "title": "PFAS in wastewater residuals",
+      "funder": "Strategic Environmental Research and Development Program",
+      "sector": "Federal",
+      "instrument": "Research contract (BAA)",
+      "route": "Business",
+      "status": "Open",
+      "verifiedOn": "2026-12-04",
+      "deadline": "2027-01-07",
+      "deadlineAt": "2027-01-07T14:00:00-05:00",
+      "deadlineNote": "2 p.m. Eastern · mandatory Core pre-proposal",
+      "amount": "Up to $350,000 limited scope. Standard budgets depend on the work.",
+      "fit": "The sponsor seeks evidence of treatment performance in sludge and biosolids, including the fate of residual material. A laboratory team could pair analytical results with an independent mass-balance assessment.",
+      "eligibility": "Private industry uses the FY28 Core BAA instructions. Lab, bench or field work can qualify. A full proposal follows only when requested under the competition.",
+      "nextStep": "Select limited or standard scope, confirm access to samples and analytical capacity, and follow the non-federal pre-proposal instructions.",
+      "source": "https://serdp-estcp.mil/workwithus/callforproposal?Id=ff39d83f-5747-49ab-a42b-08f2bb01504b&slug=development-of-residuals-management-options-of-pfas-impacted-wastewater-streams",
+      "evidence": [
+        {
+          "label": "FY28 Core instructions",
+          "url": "https://serdp-estcp.mil/workwithus/solicitation?id=0ac3a009-ace9-457c-b92e-bd722e172f90"
+        },
+        {
+          "label": "Pre-proposal deadline",
+          "url": "https://serdp-estcp.mil/newsitems/details/1ad2a7c0-025e-4502-b82e-38b17f5188ed/serdp-releases-fy-2028-core-solicitation"
+        }
+      ]
+    },
+    {
+      "id": "epa-destruction-26",
+      "title": "PFAS destruction in environmental media",
+      "funder": "U.S. Environmental Protection Agency",
+      "sector": "Federal",
+      "instrument": "Research grant",
+      "route": "Eligible lead only",
+      "status": "Open",
+      "verifiedOn": "2026-12-04",
+      "deadline": "2027-01-20",
+      "deadlineAt": "2027-01-20T23:59:00-05:00",
+      "deadlineNote": "11:59 p.m. Eastern · eligible lead’s deadline",
+      "amount": "Up to $1.3M per prime award",
+      "fit": "An eligible principal investigator may need environmental analytics, quality assurance or data-management services for a destruction demonstration.",
+      "eligibility": "U.S. nonprofits, higher education and qualifying state, local, territorial or Tribal bodies may lead. The consulting LLC can compete for procurement contracts issued by an eligible recipient.",
+      "nextStep": "Monitor purchasing notices from eligible research institutions. Section 4.C requires compliant competition before a consultant is named in the application.",
+      "source": "https://simpler.grants.gov/opportunity/04e28810-91a8-460f-825c-02824dcfa83a",
+      "evidence": [
+        {
+          "label": "NOFO §§2, 4.C and 5.A",
+          "url": "https://files.simpler.grants.gov/opportunities/04e28810-91a8-460f-825c-02824dcfa83a/attachments/55b60055-96b2-4f26-b58e-a35718df5084/EPA-OA-OASES-26-09_-_PFAS_Destruction_-_Final.pdf"
+        }
+      ]
+    },
+    {
+      "id": "epa-water-26",
+      "title": "Real-time optimization of small and medium water systems",
+      "funder": "U.S. Environmental Protection Agency",
+      "sector": "Federal",
+      "instrument": "Research grant",
+      "route": "Eligible lead only",
+      "status": "Open",
+      "verifiedOn": "2026-12-04",
+      "deadline": "2027-02-03",
+      "deadlineAt": "2027-02-03T23:59:00-05:00",
+      "deadlineNote": "11:59 p.m. Eastern · eligible lead’s deadline",
+      "amount": "$2M program total across up to two awards",
+      "fit": "The December 4 notice calls for water-treatment data inventories, validation and performance analysis that utilities can transfer across facilities.",
+      "eligibility": "Lead organizations are public water systems, qualifying regional water organizations, higher education or eligible nonprofits. Consultant opportunities depend on an eligible recipient’s procurement.",
+      "nextStep": "Use the prime’s purchasing process for prospective data work. The program total is the sponsor’s full budget.",
+      "source": "https://simpler.grants.gov/opportunity/7e247edb-d394-4c07-8d4a-1fef53e22bdf",
+      "evidence": [
+        {
+          "label": "Full announcement, eligibility and dates",
+          "url": "https://files.simpler.grants.gov/opportunities/7e247edb-d394-4c07-8d4a-1fef53e22bdf/attachments/088d2dcb-37d5-431f-ae59-86d8bbca8371/EPA-OA-OASES-26-13.pdf"
+        }
+      ]
+    },
+    {
+      "id": "nsf-phase1-27",
+      "title": "America’s Seed Fund · Phase I SBIR",
+      "funder": "National Science Foundation",
+      "sector": "Federal",
+      "instrument": "Research grant",
+      "route": "Business",
+      "status": "Open",
+      "verifiedOn": "2026-12-04",
+      "deadline": "2027-03-04",
+      "deadlineAt": "2027-03-04T17:00:00-05:00",
+      "deadlineNote": "5 p.m. applicant local time · next full-proposal deadline for an NC business",
+      "amount": "Up to $305,000 for Phase I",
+      "fit": "Commercializable deep technology with a genuine technical unknown, such as a novel PFAS measurement or treatment product. Ordinary client consulting is outside the program’s R&D scope.",
+      "eligibility": "A qualifying U.S. small business must obtain a Project Pitch invitation. Qualifying ownership can include permanent residents. The PI must be at least 51% employed by the firm at award and during the work. NSF ordinarily considers outside work over 19.6 hours per week a conflict.",
+      "nextStep": "Identify a qualifying PI, document ownership and have a company officer submit the pitch using the UEI. The award ceiling applies to the full proposal.",
+      "source": "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-small-business-technology/nsf26-510/solicitation",
+      "evidence": [
+        {
+          "label": "Open federal listing",
+          "url": "https://simpler.grants.gov/opportunity/d2083747-1b34-40ad-be72-318a7154101d"
+        },
+        {
+          "label": "Nov 30 pitch update",
+          "url": "https://seedfund.nsf.gov/critical-information/"
+        },
+        {
+          "label": "SBA ownership and size rules",
+          "url": "https://www.sbir.gov/faq/eligibility-requirements"
+        }
+      ]
+    },
+    {
+      "id": "onenc-incentive-27",
+      "title": "One North Carolina · Phase I Incentive",
+      "funder": "North Carolina Department of Commerce",
+      "sector": "State",
+      "instrument": "Proposal-cost reimbursement",
+      "route": "Business",
+      "status": "Open",
+      "verifiedOn": "2026-12-04",
+      "deadline": "2027-06-30",
+      "deadlineAt": "2027-06-30T23:59:00-05:00",
+      "deadlineNote": "11:59 p.m. EST as printed, or earlier if funds run out. Submit before the evening cutoff in NC.",
+      "amount": "Up to $12,000 of eligible preparation costs",
+      "fit": "Recover a portion of eligible costs after submitting a federal Phase I proposal. A qualifying federal receipt, rather than a federal award, triggers this route.",
+      "eligibility": "NC for-profit small business with a federal Phase I or Fast-Track proposal received during the FY27 window. At least 51% of proposed activity must take place in NC if funded. Initial reimbursement can cover up to 75% in tiers 1–2 or 50% in tier 3.",
+      "nextStep": "Save the federal receipt and expense evidence, confirm the principal place of business and current county tier, then check remaining funds with Commerce.",
+      "source": "https://www.commerce.nc.gov/oncsbp-incentive-solicitation-fy-2027/download?attachment=",
+      "evidence": [
+        {
+          "label": "NC Commerce applications",
+          "url": "https://www.commerce.nc.gov/grants-incentives/technology-funds/one-north-carolina-small-business-program"
+        }
+      ]
+    },
+    {
+      "id": "pulitzer-us-local",
+      "title": "U.S. Local News Reporting Grants",
+      "funder": "Pulitzer Center",
+      "sector": "Nonprofit / foundation",
+      "instrument": "Reporting grant",
+      "route": "Individual",
+      "status": "Rolling",
+      "verifiedOn": "2026-12-04",
+      "deadline": null,
+      "deadlineAt": null,
+      "deadlineNote": "Rolling submissions, year-round",
+      "amount": "Project budget reviewed individually. No stated range.",
+      "fit": "An independently edited investigation into unequal access to safe drinking water, with original data work and a local NC publisher committed to the story.",
+      "eligibility": "Freelance and staff journalists may apply for reporting published through a U.S. local outlet. A university affiliation or U.S. citizenship is unnecessary. Data work must support a reported story.",
+      "nextStep": "Prepare a 250-word project description, a budget and a local outlet distribution plan. The Center identifies the MacArthur Foundation among its sources of reporting support.",
+      "source": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/us-local-news-reporting-grants",
+      "evidence": []
+    }
+  ],
+  "issues": [
+    {
+      "id": "issue-3",
+      "issue": 3,
+      "published": "2026-11-30",
+      "title": "What the final UCMR 5 results show in North Carolina",
+      "summary": "County-level screening, five legislative proposals and the next federal monitoring milestones. The publisher corrected its statewide screening figures on December 3 after excluding lithium.",
+      "url": "https://buttondown.com/carolinapfasweekly/archive/carolina-pfas-weekly-issue-3-70-nc-counties-screen/",
+      "correctedUrl": "https://tossonanalytics.com/insights/2026-11-30-issue-3-carolina-pfas-weekly",
+      "tags": [
+        "Monitoring",
+        "Policy"
+      ]
+    },
+    {
+      "id": "issue-2",
+      "issue": 2,
+      "published": "2026-11-23",
+      "title": "New Hanover’s water lines and federal reporting proposals",
+      "summary": "How settlement funds enter the local water-line program, and what proposed federal reporting exemptions could change.",
+      "url": "https://buttondown.com/carolinapfasweekly/archive/carolina-pfas-weekly-issue-2-new-hanover-turns/",
+      "correctedUrl": null,
+      "tags": [
+        "Water systems",
+        "Policy"
+      ]
+    },
+    {
+      "id": "issue-1",
+      "issue": 1,
+      "published": "2026-11-16",
+      "title": "DEQ’s review of the Chemours cleanup plan",
+      "summary": "The state’s assessment of the Fayetteville Works cleanup proposal and a court deadline affecting public water systems.",
+      "url": "https://buttondown.com/carolinapfasweekly/archive/carolina-pfas-weekly-issue-1-deq-finds-significant/",
+      "correctedUrl": null,
+      "tags": [
+        "Cleanup",
+        "Policy"
+      ]
+    },
+    {
+      "id": "issue-0",
+      "issue": 0,
+      "published": "2026-11-11",
+      "title": "The first statewide baseline and the private-well gap",
+      "summary": "The inaugural dispatch set public-system sampling beside expanded well testing and the coverage gap for households using private wells. Use the revised Issue 3 for later statewide figures.",
+      "url": "https://buttondown.com/carolinapfasweekly/archive/carolina-pfas-weekly-issue-0-final-ucmr-5-nc/",
+      "correctedUrl": null,
+      "tags": [
+        "Monitoring",
+        "Private wells"
+      ]
+    }
+  ],
+  "newsletter": {
+    "name": "Carolina PFAS Weekly",
+    "archive": "https://buttondown.com/carolinapfasweekly/archive/",
+    "subscribe": "https://buttondown.com/carolinapfasweekly",
+    "rss": "https://buttondown.com/carolinapfasweekly/rss"
+  }
+}

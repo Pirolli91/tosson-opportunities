@@ -1,0 +1,22 @@
+{
+  "key": "tosson-opportunities",
+  "title": "Tosson Environmental Analytics",
+  "division": "Services & funding",
+  "region": "North Carolina",
+  "description": "PFAS and environmental data services, public-sector research opportunities, and the Carolina PFAS Weekly archive.",
+  "notesIntro": "Eligibility evidence, editorial dates, and the publisher’s archive sources.",
+  "footer": "Tosson Services LLC dba Tosson Environmental Analytics",
+  "color": "#22604c",
+  "deep": "#214237",
+  "pale": "#e7f0e5",
+  "highlight": "#d1dc9b",
+  "private": false,
+  "photo": {
+    "alt": "Trees along a bend of the Haw River in Haw River State Park.",
+    "place": "Haw River State Park",
+    "credit": "Anthony Crider, “Haw River State Park” (CC BY 2.0).",
+    "url": "https://commons.wikimedia.org/wiki/File:Haw_River_State_Park.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  }
+}
